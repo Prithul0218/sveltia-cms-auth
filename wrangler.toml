@@ -1,3 +1,9 @@
 name = "sveltia-cms-auth"
 main = "src/index.js"
 compatibility_date = "2026-11-11"
+
+# Plain settings, kept here so a rebuild does not drop them. GITHUB_CLIENT_SECRET is a Secret set in the
+# Cloudflare dashboard only; never put it in this file.
+[vars]
+GITHUB_CLIENT_ID = "Iv23likH1tqBtVJyPivz"
+ALLOWED_DOMAINS = "isprithul.me"
